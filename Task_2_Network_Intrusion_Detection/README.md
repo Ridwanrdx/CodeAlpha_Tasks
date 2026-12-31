@@ -139,6 +139,15 @@ The nftables firewall rule also demonstrated the ability to filter incoming ICMP
 
 These tests provided practical experience in intrusion detection, security alert monitoring and basic network traffic filtering.
 
+Limitations
+
+* The practical exercise focused mainly on ICMP traffic detection rather than detecting multiple types of network attacks.
+* The detection rule was a basic custom rule and was not designed to identify every form of malicious activity.
+* Suricata generated alerts, while nftables handled packet filtering separately.
+* Automatic blocking of detected threats by Suricata was not configured.
+* No centralized dashboard or graphical monitoring system was implemented.
+* Testing was performed in a controlled lab environment.
+
 ## Expected Learning Outcomes
 
 - Understand how network-based intrusion detection works.
