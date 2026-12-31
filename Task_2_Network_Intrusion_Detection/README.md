@@ -26,6 +26,11 @@ The project demonstrates how network traffic can be monitored, how custom detect
 - Oracle VirtualBox
 - Linux Terminal
 
+## Additional Documentation
+
+- [Commands and Configuration Guide](Documentation/commands.md)
+- [Custom Suricata Rules](Rules/local.rules)
+
 ## Implementation
 
 ### 1. Suricata Installation and Configuration
@@ -95,41 +100,27 @@ The detection and firewall filtering functions were handled separately by Surica
 
 The screenshots below provide evidence of the installation, configuration, detection and firewall testing.
 
-### 1. Suricata Installation
+The following screenshots document the installation, configuration, detection and firewall testing performed during the project.
 
-![Suricata Installation](screenshots/01-suricata-installation.png)
+1. Suricata Installation
 
-### 2. Network Interface Configuration
+2. Network Interface Configuration
 
-![Network Interface Configuration](screenshots/02-network-interface-configuration.png)
+3. Custom IDS Rule
 
-### 3. Custom IDS Rule
+4. Intrusion Detection Alerts
 
-![Custom IDS Rule](screenshots/03-custom-ids-rule.png)
+5. Firewall Response
 
-### 4. Intrusion Detection Alerts
+6. IDS and Firewall Testing
 
-![Intrusion Detection Alerts](screenshots/04-intrusion-detection-alerts.png)
+7. Blocked Ping Verification
 
-### 5. Firewall Response
+8. Firewall Drop Counter
 
-![Firewall Response](screenshots/05-firewall-response.png)
+9. Live ICMP Detection
 
-### 6. IDS and Firewall Testing
 
-![IDS and Firewall Testing](screenshots/06-ids-firewall-testing.png)
-
-### 7. Blocked Ping Verification
-
-![Blocked Ping Verification](screenshots/07-blocked-ping-verification.png)
-
-### 8. Firewall Drop Counter
-
-![Firewall Drop Counter](screenshots/08-firewall-drop-counter.png)
-
-### 9. Live ICMP Detection
-
-![Live ICMP Detection](screenshots/09-live-icmp-detection.png)
 
 ## Results
 
@@ -139,7 +130,7 @@ The nftables firewall rule also demonstrated the ability to filter incoming ICMP
 
 These tests provided practical experience in intrusion detection, security alert monitoring and basic network traffic filtering.
 
-Limitations
+## Limitations
 
 * The practical exercise focused mainly on ICMP traffic detection rather than detecting multiple types of network attacks.
 * The detection rule was a basic custom rule and was not designed to identify every form of malicious activity.
