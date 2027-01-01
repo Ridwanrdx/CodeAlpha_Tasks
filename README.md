@@ -14,6 +14,8 @@ The internship focuses on practical cybersecurity concepts, network security, th
 - Covered phishing identification, warning signs and prevention techniques.
 - Created an explanatory video demonstration.
 
+**Project Documentation:** [View Task 1](Task_1_Phishing_Awareness_Training/README.md)
+
 ### Task 2: Network Intrusion Detection System
 
 - Installed and configured Suricata on Kali Linux.
